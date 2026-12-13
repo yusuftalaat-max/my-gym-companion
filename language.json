@@ -1,0 +1,42 @@
+{
+  "home": [
+    "Today",
+    "اليوم"
+  ],
+  "week": [
+    "Plan",
+    "الخطة"
+  ],
+  "gym": [
+    "Equipment",
+    "الأجهزة"
+  ],
+  "log": [
+    "History",
+    "السجل"
+  ],
+  "busy": [
+    "Machine busy or unavailable",
+    "الجهاز مشغول أو غير متاح"
+  ],
+  "stop": [
+    "Stop for pain, dizziness, chest pressure or unusual breathlessness. Seek urgent help for severe symptoms.",
+    "توقفي عند الألم أو الدوار أو ضغط الصدر أو ضيق النفس غير المعتاد. اطلبي المساعدة العاجلة للأعراض الشديدة."
+  ],
+  "later": [
+    "Come back later",
+    "العودة لاحقًا"
+  ],
+  "skip": [
+    "Skip entirely",
+    "تخطي نهائي"
+  ],
+  "back": [
+    "Back",
+    "رجوع"
+  ],
+  "save": [
+    "Save",
+    "حفظ"
+  ]
+}
