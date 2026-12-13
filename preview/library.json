@@ -1,0 +1,381 @@
+{
+  "equipment": {
+    "walk": [
+      "Level walk",
+      "مشي على سطح مستوٍ",
+      "Choose a clear, flat route.",
+      "اختاري مسارًا مستويًا وخاليًا."
+    ],
+    "mill": [
+      "Treadmill",
+      "جهاز المشي",
+      "Locate stop with staff first. Keep incline flat.",
+      "حددي زر الإيقاف مع المدربة أولاً وبدون ميل."
+    ],
+    "leg": [
+      "Leg press",
+      "جهاز ضغط الأرجل",
+      "Have a trainer fit the seat and set range stops.",
+      "اطلبي من المدربة ضبط المقعد وحدود الحركة."
+    ],
+    "push": [
+      "Chest press",
+      "جهاز ضغط الصدر",
+      "Have staff align handles with mid-chest.",
+      "اطلبي ضبط المقابض عند منتصف الصدر."
+    ],
+    "pull": [
+      "Low row",
+      "جهاز التجديف المنخفض",
+      "Ask staff to adjust chest support and reach.",
+      "اطلبي ضبط مسند الصدر ومسافة الوصول."
+    ],
+    "chair": [
+      "Stable chair",
+      "كرسي ثابت",
+      "Use a firm, non-slip chair without wheels. Feet flat.",
+      "اختاري كرسيًا ثابتًا بلا عجلات وضعي القدمين على الأرض."
+    ],
+    "wall": [
+      "Clear wall",
+      "حائط ثابت",
+      "Use a solid wall. Hands at chest height.",
+      "ضعي اليدين بمستوى الصدر على حائط ثابت."
+    ],
+    "pulley": [
+      "Low pulley",
+      "بكرة منخفضة",
+      "Fit the footrests with staff. Keep knees soft.",
+      "اضبطي مساند القدمين مع المدربة مع ثني الركبتين قليلاً."
+    ]
+  },
+  "exercises": {
+    "floor": {
+      "machine": "walk",
+      "pattern": "walk",
+      "name": [
+        "Easy walk",
+        "مشي خفيف"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "legs-cardio",
+      "review": true,
+      "sets": 1,
+      "minutes": 5
+    },
+    "belt": {
+      "machine": "mill",
+      "pattern": "walk",
+      "name": [
+        "Level treadmill walk",
+        "مشي بدون ميل"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "legs-cardio",
+      "review": true,
+      "sets": 1,
+      "minutes": 5
+    },
+    "legs": {
+      "machine": "leg",
+      "pattern": "legs",
+      "name": [
+        "Leg press",
+        "ضغط الأرجل"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "legs",
+      "review": true,
+      "sets": 1,
+      "reps": 6
+    },
+    "press": {
+      "machine": "push",
+      "pattern": "push",
+      "name": [
+        "Chest press",
+        "ضغط الصدر"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "push",
+      "review": true,
+      "sets": 1,
+      "reps": 6
+    },
+    "row": {
+      "machine": "pull",
+      "pattern": "pull",
+      "name": [
+        "Seated row",
+        "تجديف جالس"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "pull",
+      "review": true,
+      "sets": 1,
+      "reps": 6
+    },
+    "chair": {
+      "machine": "chair",
+      "pattern": "legs",
+      "name": [
+        "Sit to stand",
+        "الجلوس والوقوف"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "legs",
+      "review": true,
+      "sets": 1,
+      "reps": 6,
+      "extra": [
+        "balance"
+      ]
+    },
+    "wall": {
+      "machine": "wall",
+      "pattern": "push",
+      "name": [
+        "Wall press-up",
+        "الضغط على الحائط"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "push",
+      "review": true,
+      "sets": 1,
+      "reps": 6,
+      "extra": [
+        "wrist",
+        "balance",
+        "knee"
+      ]
+    },
+    "cable": {
+      "machine": "pulley",
+      "pattern": "pull",
+      "name": [
+        "Seated cable row",
+        "تجديف بالكابل"
+      ],
+      "level": 1,
+      "goal": "general",
+      "target": "pull",
+      "review": true,
+      "sets": 1,
+      "reps": 6,
+      "extra": [
+        "knee"
+      ]
+    }
+  },
+  "plans": [
+    [
+      "Full body A",
+      "تمارين الجسم أ",
+      "belt",
+      "legs",
+      "press",
+      "row"
+    ],
+    [
+      "Easy cardio",
+      "كارديو خفيف",
+      "belt",
+      "floor"
+    ],
+    [
+      "Full body B",
+      "تمارين الجسم ب",
+      "floor",
+      "row",
+      "legs",
+      "press"
+    ],
+    [
+      "Optional walk",
+      "مشي اختياري",
+      "floor"
+    ]
+  ],
+  "rules": {
+    "maxLevel": 1,
+    "goal": "general",
+    "rest": 60,
+    "blocked": [],
+    "limits": {
+      "walk": [
+        "knee",
+        "back",
+        "balance"
+      ],
+      "legs": [
+        "knee",
+        "back"
+      ],
+      "push": [
+        "shoulder",
+        "back",
+        "wrist"
+      ],
+      "pull": [
+        "shoulder",
+        "back",
+        "wrist"
+      ]
+    },
+    "areas": {
+      "knee": [
+        "Knee",
+        "الركبة"
+      ],
+      "shoulder": [
+        "Shoulder",
+        "الكتف"
+      ],
+      "back": [
+        "Back",
+        "الظهر"
+      ],
+      "balance": [
+        "Balance",
+        "التوازن"
+      ],
+      "wrist": [
+        "Wrist",
+        "الرسغ"
+      ]
+    }
+  },
+  "language": {
+    "home": [
+      "Today",
+      "اليوم"
+    ],
+    "week": [
+      "Plan",
+      "الخطة"
+    ],
+    "gym": [
+      "Equipment",
+      "الأجهزة"
+    ],
+    "log": [
+      "History",
+      "السجل"
+    ],
+    "busy": [
+      "Machine busy or unavailable",
+      "الجهاز مشغول أو غير متاح"
+    ],
+    "stop": [
+      "Stop for pain, dizziness, chest pressure or unusual breathlessness. Seek urgent help for severe symptoms.",
+      "توقفي عند الألم أو الدوار أو ضغط الصدر أو ضيق النفس غير المعتاد. اطلبي المساعدة العاجلة للأعراض الشديدة."
+    ],
+    "later": [
+      "Come back later",
+      "العودة لاحقًا"
+    ],
+    "skip": [
+      "Skip entirely",
+      "تخطي نهائي"
+    ],
+    "back": [
+      "Back",
+      "رجوع"
+    ],
+    "save": [
+      "Save",
+      "حفظ"
+    ]
+  },
+  "swaps": {
+    "belt": [
+      "floor"
+    ],
+    "floor": [
+      "belt"
+    ],
+    "legs": [
+      "chair"
+    ],
+    "chair": [
+      "legs"
+    ],
+    "press": [
+      "wall"
+    ],
+    "wall": [
+      "press"
+    ],
+    "row": [
+      "cable"
+    ],
+    "cable": [
+      "row"
+    ]
+  },
+  "media": {
+    "belt": [
+      "8nIZsFfvKpM",
+      "Malvern Active",
+      "artis-run_DBK0",
+      "Walk at a conversational pace. No incline.",
+      "امشي بسرعة تسمح بالكلام وبدون ميل."
+    ],
+    "floor": [
+      "Vlr6Ga5UVdw",
+      "Todd Martin MD",
+      null,
+      "Look ahead. Keep shoulders relaxed.",
+      "انظري للأمام وأرخي الكتفين."
+    ],
+    "legs": [
+      "IBcm6r04IHo",
+      "Magna Vitae",
+      "selection-700-leg-press_MNAC",
+      "Keep your back supported. Don’t lock your knees.",
+      "ثبتي ظهرك على المسند ولا تفردي الركبتين بالكامل."
+    ],
+    "press": [
+      "EzjXwcOaX84",
+      "Technogym",
+      "selection-chest-press-med_C97000-ANVK",
+      "Press forward slowly. Keep your back on the pad.",
+      "ادفعي ببطء مع تثبيت الظهر على المسند."
+    ],
+    "row": [
+      "wj0zJXh1Iug",
+      "Magna Vitae",
+      "selection-900-low-row_MNHP",
+      "Keep your chest supported. Draw elbows back slowly.",
+      "ثبتي صدرك على المسند واسحبي المرفقين للخلف ببطء."
+    ],
+    "chair": [
+      "Dg20pIkkzh8",
+      "NHS Plymouth Physiotherapy",
+      null,
+      "Lean slightly forward. Stand slowly and sit with control.",
+      "ميلي قليلاً للأمام ثم قفي واجلسي ببطء."
+    ],
+    "wall": [
+      "eQJ-8nD5UvE",
+      "Rotherham NHS",
+      null,
+      "Keep a straight body. Bend elbows slowly and press back.",
+      "حافظي على استقامة الجسم واثني المرفقين ببطء ثم ادفعي للخلف."
+    ],
+    "cable": [
+      "xQNrFHEMhI4",
+      "Bodybuilding.com",
+      "selection-900-pulley_MNWP",
+      "Stay upright. Pull toward your waist without rocking.",
+      "اجلسي باستقامة واسحبي نحو الخصر دون تأرجح."
+    ]
+  }
+}
