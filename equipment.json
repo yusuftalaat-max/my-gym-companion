@@ -1,0 +1,32 @@
+{
+  "walk": [
+    "Level walk",
+    "مشي على سطح مستوٍ",
+    "Choose a clear, flat route.",
+    "اختاري مسارًا مستويًا وخاليًا."
+  ],
+  "mill": [
+    "Treadmill",
+    "جهاز المشي",
+    "Locate stop with staff first. Keep incline flat.",
+    "حددي زر الإيقاف مع المدربة أولاً وبدون ميل."
+  ],
+  "leg": [
+    "Leg press",
+    "جهاز ضغط الأرجل",
+    "Have a trainer fit the seat and set range stops.",
+    "اطلبي من المدربة ضبط المقعد وحدود الحركة."
+  ],
+  "push": [
+    "Chest press",
+    "جهاز ضغط الصدر",
+    "Have staff align handles with mid-chest.",
+    "اطلبي ضبط المقابض عند منتصف الصدر."
+  ],
+  "pull": [
+    "Low row",
+    "جهاز التجديف المنخفض",
+    "Ask staff to adjust chest support and reach.",
+    "اطلبي ضبط مسند الصدر ومسافة الوصول."
+  ]
+}
