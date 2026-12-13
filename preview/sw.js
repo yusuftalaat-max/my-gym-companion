@@ -1,4 +1,4 @@
-const version='coach-preview-2.0.0'
+const version='coach-preview-2.0.2'
 const assets=['./','index.html','app.js','library.json','style.css','manifest.webmanifest','../icon.svg','media.md']
 self.oninstall=e=>e.waitUntil(caches.open(version).then(c=>c.addAll(assets.map(a=>new Request(new URL(a,self.location),{cache:'reload'})))))
 self.onactivate=e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('coach-preview-')&&x!==version).map(x=>caches.delete(x)))).then(()=>clients.claim()))
