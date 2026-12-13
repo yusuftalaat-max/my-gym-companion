@@ -4,7 +4,7 @@ YouTube standard embeds only, with publisher controls, loop and playlist. Rights
 https://developers.google.com/youtube/player_parameters
 
 - belt · Malvern Active · https://www.youtube.com/watch?v=8nIZsFfvKpM  · https://www.technogym.com/en-SA/product/artis-run_DBK0.html
-- floor · Todd Martin MD · https://www.youtube.com/watch?v=Vlr6Ga5UVdw 
+- floor · Margaret Martin PT · https://www.youtube.com/watch?v=P9MiooDjeUk 
 - legs · Magna Vitae · https://www.youtube.com/watch?v=IBcm6r04IHo  · https://www.technogym.com/en-SA/product/selection-700-leg-press_MNAC.html
 - press · Technogym · https://www.youtube.com/watch?v=EzjXwcOaX84  · https://www.technogym.com/en-SA/product/selection-chest-press-med_C97000-ANVK.html
 - row · Magna Vitae · https://www.youtube.com/watch?v=wj0zJXh1Iug  · https://www.technogym.com/en-SA/product/selection-900-low-row_MNHP.html
