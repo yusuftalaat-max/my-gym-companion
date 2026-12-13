@@ -1,0 +1,8 @@
+{
+  "belt": [
+    "floor"
+  ],
+  "floor": [
+    "belt"
+  ]
+}
