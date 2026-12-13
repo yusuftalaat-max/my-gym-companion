@@ -1,0 +1,72 @@
+{
+  "floor": {
+    "machine": "walk",
+    "pattern": "walk",
+    "name": [
+      "Easy walk",
+      "مشي خفيف"
+    ],
+    "level": 1,
+    "goal": "general",
+    "target": "legs-cardio",
+    "review": true,
+    "sets": 1,
+    "minutes": 5
+  },
+  "belt": {
+    "machine": "mill",
+    "pattern": "walk",
+    "name": [
+      "Level treadmill walk",
+      "مشي بدون ميل"
+    ],
+    "level": 1,
+    "goal": "general",
+    "target": "legs-cardio",
+    "review": true,
+    "sets": 1,
+    "minutes": 5
+  },
+  "legs": {
+    "machine": "leg",
+    "pattern": "legs",
+    "name": [
+      "Leg press",
+      "ضغط الأرجل"
+    ],
+    "level": 1,
+    "goal": "general",
+    "target": "legs",
+    "review": true,
+    "sets": 1,
+    "reps": 6
+  },
+  "press": {
+    "machine": "push",
+    "pattern": "push",
+    "name": [
+      "Chest press",
+      "ضغط الصدر"
+    ],
+    "level": 1,
+    "goal": "general",
+    "target": "push",
+    "review": true,
+    "sets": 1,
+    "reps": 6
+  },
+  "row": {
+    "machine": "pull",
+    "pattern": "pull",
+    "name": [
+      "Seated row",
+      "تجديف جالس"
+    ],
+    "level": 1,
+    "goal": "general",
+    "target": "pull",
+    "review": true,
+    "sets": 1,
+    "reps": 6
+  }
+}
